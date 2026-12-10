@@ -28,23 +28,23 @@
     },
     "parameters": {
       "f0": {
-        "value": 0.0019598658755084243,
-        "errneg": 3.419731355578173e-05,
-        "errpos": 3.5493874371256545e-05,
+        "value": 0.002105917673088437,
+        "errneg": 3.398848456437906e-05,
+        "errpos": 3.596467476060664e-05,
         "status": "fitted",
         "unit": "Jy"
       },
       "nua_0": {
-        "value": 1.3334006828076759,
-        "errneg": 0.22773261515262866,
-        "errpos": 0.28556577032775965,
+        "value": 1.8478801256125623,
+        "errneg": 0.23162542601518443,
+        "errpos": 0.2394124780511524,
         "status": "fitted",
         "unit": "GHz"
       },
       "num_0": {
-        "value": 15610.720345303926,
-        "errneg": 586.5719099328871,
-        "errpos": 623.1435942535372,
+        "value": 14059.344470466804,
+        "errneg": 511.73117016573997,
+        "errpos": 518.9356996871338,
         "status": "fitted",
         "unit": "GHz"
       },
@@ -63,9 +63,9 @@
         "unit": null
       },
       "t_j": {
-        "value": 12.782841622834377,
-        "errneg": 0.4346468564555881,
-        "errpos": 0.4519933664783675,
+        "value": 12.321237467021003,
+        "errneg": 0.3618256599138405,
+        "errpos": 0.3536602184544755,
         "status": "fitted",
         "unit": "d"
       }
@@ -84,10 +84,13 @@
     "ndata": 41,
     "nfit": 4,
     "DOF": 37,
-    "chisq": 269.4001647827526,
-    "redchisq": 7.281085534668989,
-    "AIC": 277.4001647827526,
-    "BIC": 284.2544530495698
+    "chisq": 305.2035188894296,
+    "redchisq": 8.248743753768366,
+    "AIC": 313.2035188894296,
+    "BIC": 320.0578071562468,
+    "fit_upper_limits": true,
+    "nupper": 2,
+    "upper_limit_log_likelihood": -8.714371742825207
   },
   "config": {
     "burst": {
@@ -108,6 +111,7 @@
       "type": "forward_only",
       "k": 0,
       "p": 2.2,
+      "break_smoothing": 0.2,
       "reverse_shell": "thick",
       "fit_g": false
     },
@@ -168,6 +172,9 @@
       },
       "max_rest_freq": 2470000.0,
       "fit_xrt": false,
+      "fit_upper_limits": true,
+      "extinction_bands": {},
+      "extinction_band_frequencies": {},
       "param_keys": [
         "f0",
         "nua_0",

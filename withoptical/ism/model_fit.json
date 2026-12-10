@@ -31,23 +31,23 @@
     },
     "parameters": {
       "f0": {
-        "value": 0.0020000521147619677,
-        "errneg": 4.685915405557234e-05,
-        "errpos": 4.866619542410718e-05,
+        "value": 0.0019619698141244944,
+        "errneg": 4.5913814824637524e-05,
+        "errpos": 4.674628111806314e-05,
         "status": "fitted",
         "unit": "Jy"
       },
       "f0_rev": {
-        "value": 0.004966506608561209,
-        "errneg": 0.0008406196085909727,
-        "errpos": 0.0009743572768692622,
+        "value": 0.004322071401921427,
+        "errneg": 0.000806444314966731,
+        "errpos": 0.000948991613795809,
         "status": "fitted",
         "unit": "Jy"
       },
       "nua0_rev": {
-        "value": 19.7824797522899,
-        "errneg": 2.338420830084935,
-        "errpos": 2.7461957472373903,
+        "value": 19.389249641723353,
+        "errneg": 2.55451352904214,
+        "errpos": 2.9271098535475772,
         "status": "fitted",
         "unit": "GHz"
       },
@@ -66,16 +66,16 @@
         "unit": "GHz"
       },
       "nua_0": {
-        "value": 10.873506299522287,
-        "errneg": 0.28295886095106404,
-        "errpos": 0.28150448340319834,
+        "value": 9.622652549927317,
+        "errneg": 0.23969087507599873,
+        "errpos": 0.24608491439177094,
         "status": "fitted",
         "unit": "GHz"
       },
       "num_0": {
-        "value": 9930.765561797783,
-        "errneg": 107.64416500279731,
-        "errpos": 52.115653323577135,
+        "value": 9913.638162818077,
+        "errneg": 124.9195625238608,
+        "errpos": 63.375649039557175,
         "status": "fitted",
         "unit": "GHz"
       },
@@ -110,10 +110,13 @@
     "ndata": 57,
     "nfit": 5,
     "DOF": 52,
-    "chisq": 2658.1976973665546,
-    "redchisq": 51.11918648781836,
-    "AIC": 2668.1976973665546,
-    "BIC": 2678.4129537057274
+    "chisq": 3246.5257374227454,
+    "redchisq": 62.43318725812972,
+    "AIC": 3256.5257374227454,
+    "BIC": 3266.740993761918,
+    "fit_upper_limits": true,
+    "nupper": 3,
+    "upper_limit_log_likelihood": -1.8036945440404621
   },
   "config": {
     "burst": {
@@ -134,6 +137,7 @@
       "type": "forward_reverse",
       "k": 0,
       "p": 2.2,
+      "break_smoothing": 0.2,
       "reverse_shell": "thick",
       "fit_g": false
     },
@@ -194,6 +198,9 @@
       },
       "max_rest_freq": 2470000.0,
       "fit_xrt": false,
+      "fit_upper_limits": true,
+      "extinction_bands": {},
+      "extinction_band_frequencies": {},
       "param_keys": [
         "f0",
         "f0_rev",
