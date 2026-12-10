@@ -7,7 +7,8 @@ Output format for GRBafterglowfit: obsdate,freq,flux,err,rms
 - freq is GHz.
 - flux and err are microJy.
 - rms is 0 for all optical/NIR photometry here because the GCNs provide magnitude errors, not separate image rms values.
-- No Galactic extinction correction is applied to any point.
+- Galactic extinction: corrected (Dec 2026). E(B-V) = 0.0085 mag (Schlafly & Finkbeiner 2011), Fitzpatrick (1999) R_V = 3.1 at each adopted effective wavelength: A = 0.034 (B), 0.032 (g), 0.026 (V), 0.022 (r), 0.020 (R), 0.014 (I), 0.007 (J), 0.004 (H) mag, i.e. fluxes x1.004-1.032. The per-point values below are BEFORE this correction; see remeasure/galactic_extinction.py. rms (10% floor) recomputed from the corrected flux.
+- Host extinction: not corrected. The Skynet BVRI colours at 0.10-0.13 d give beta = -0.61 to -0.63 (F_nu ~ nu^beta), as expected for an unextincted spectrum with nu_m < nu < nu_c and p ~ 2.2-2.3, so host dust is small.
 
 ## Shared formulas
 

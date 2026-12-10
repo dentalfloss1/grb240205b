@@ -1,0 +1,18 @@
+E(B-V)=0.0085 SF11, F99 R_V=3.1
+fitp/otherdata.txt
+fitp/test/otherdata.txt
+forwardonly/ism/otherdata.txt
+forwardonly/wind/otherdata.txt
+forwardreverse/ism/otherdata.txt
+forwardreverse/ism/thinshell/fitg/otherdata.txt
+forwardreverse/ism/thinshell/fixg/otherdata.txt
+forwardreverse/wind/otherdata.txt
+jetforwardreverse/ism/otherdata.txt
+jetforwardreverse/wind/forwardonly/otherdata.txt
+jetforwardreverse/wind/otherdata.txt
+jetremovereverse/ism/otherdata.txt
+jetremovereverse/wind/otherdata.txt
+removereverse/ism/otherdata.txt
+removereverse/wind/otherdata.txt
+withoptical/ism/otherdata.txt
+withoptical/wind/otherdata.txt
