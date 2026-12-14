@@ -84,9 +84,9 @@ Data points used: 44
 Fitted parameters: 5
 Upper-limit fitting enabled: True
 Upper limits used: 3
-Upper-limit log-likelihood at posterior-median parameters: -37.2285
+Upper-limit log-likelihood at posterior-median parameters: -25.3564
 Degrees of freedom: 44 - 5 = 39
-Chi-square: 124.897
-Reduced chi-square: 3.20249
-AIC: 134.897
-BIC: 143.818
+Chi-square: 119.281
+Reduced chi-square: 3.0585
+AIC: 129.281
+BIC: 138.202
