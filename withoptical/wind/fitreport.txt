@@ -80,13 +80,13 @@ fit:
 
 === GOODNESS OF FIT ===
 Detection-only diagnostics at posterior-median parameters (including AIC/BIC):
-Data points used: 57
+Data points used: 60
 Fitted parameters: 5
 Upper-limit fitting enabled: True
 Upper limits used: 3
-Upper-limit log-likelihood at posterior-median parameters: -13.5317
-Degrees of freedom: 57 - 5 = 52
-Chi-square: 215.421
-Reduced chi-square: 4.14271
-AIC: 225.421
-BIC: 235.636
+Upper-limit log-likelihood at posterior-median parameters: -13.438
+Degrees of freedom: 60 - 5 = 55
+Chi-square: 218.129
+Reduced chi-square: 3.96597
+AIC: 228.129
+BIC: 238.6

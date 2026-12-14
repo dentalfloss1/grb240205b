@@ -20,7 +20,7 @@ import numpy as np
 import pandas as pd
 import yaml
 
-from grbfit.data import load_data, prepare_fit_data
+from grbfit.data import load_data, prepare_fit_data, prepare_upper_limit_data
 from grbfit.fit import evaluate_model_components, make_model, run_mcmc, samples_to_physical
 from grbfit.run import calculate_goodness_of_fit, normalize_config
 
@@ -273,7 +273,7 @@ def cache_key(config_path, overrides, profile):
             "config_text": config_text(config_path),
             "mcmc_overrides": overrides,
             "profile": profile,
-            "data_scope": "radio_only_v1",
+            "data_scope": "radio_only_with_limits_v2",
             "radio_sha256": hashlib.sha256(
                 Path(load_config(config_path)["data"]["radio_file"]).read_bytes()
             ).hexdigest(),
@@ -312,7 +312,8 @@ def get_samples(cfg, config_path, cache_path, overrides, profile, force_refit=Fa
         f"Radio input: {len(df)} rows; likelihood: {len(ydata)} detections; "
         f"limits: {len(upper)}; outside fitting cuts: {len(excluded)}"
     )
-    keys, sampler = run_mcmc(cfg, xdata, ydata, yerr)
+    upper_limits = prepare_upper_limit_data(upper, cfg)
+    keys, sampler = run_mcmc(cfg, xdata, ydata, yerr, upper_limits=upper_limits)
     diagnostics = getattr(sampler, "grbfit_diagnostics", {})
     thin = int(diagnostics.get("thin", 1))
     flat_sampling = sampler.get_chain(discard=0, thin=thin, flat=True)
@@ -831,8 +832,10 @@ def residual_axis_limit(residual_frames):
 
 def fit_statistics(cfg, samples, df):
     """Calculate goodness-of-fit metrics from all fitted detections."""
-    xdata, ydata, yerr, _, _, _ = prepare_fit_data(radio_data(df), cfg)
-    return calculate_goodness_of_fit(cfg, samples, xdata, ydata, yerr)
+    xdata, ydata, yerr, upper, _, _ = prepare_fit_data(radio_data(df), cfg)
+    return calculate_goodness_of_fit(
+        cfg, samples, xdata, ydata, yerr, prepare_upper_limit_data(upper, cfg)
+    )
 
 
 def write_fit_statistics(rows, output):
