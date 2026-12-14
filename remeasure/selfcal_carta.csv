@@ -1,0 +1,13 @@
+epoch,freq,flux,err,rms,image
+3,5.5,259,21,21,ep03_5.5GHz_full_selfcal.image.pbcor.fits
+3,9,587,23,21,ep03_9.0GHz_noCA06_selfcal.image.pbcor.fits
+4,5.5,357,15,17,ep04_5.5GHz_full_selfcal.image.pbcor.fits
+4,9,619,15,14,ep04_9.0GHz_full_selfcal.image.pbcor.fits
+5,5.5,622,28,33,ep05_5.5GHz_full_selfcal.image.pbcor.fits
+5,9,632,34,39,ep05_9.0GHz_noCA06_selfcal.image.pbcor.fits
+6,5.5,339,22,25,ep06_5.5GHz_noCA06_selfcal.image.pbcor.fits
+6,9,477,18,18,ep06_9.0GHz_full_selfcal.image.pbcor.fits
+7,5.5,400,15,20,ep07_5.5GHz_full_selfcal.image.pbcor.fits
+7,9,263,15,18,ep07_9.0GHz_noCA06_selfcal.image.pbcor.fits
+8,5.5,239,17,21,ep08_5.5GHz_full_selfcal.image.pbcor.fits
+8,9,169,15,17,ep08_9.0GHz_full_selfcal.image.pbcor.fits

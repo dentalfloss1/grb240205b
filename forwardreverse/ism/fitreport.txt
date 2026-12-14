@@ -15,6 +15,7 @@ model:
   type: forward_reverse
   k: 0
   p: 2.2
+  break_smoothing: 0.2
   reverse_shell: thick
   fit_g: false
 fit:
@@ -62,6 +63,9 @@ fit:
     - 2.2
   max_rest_freq: 1000.0
   fit_xrt: false
+  fit_upper_limits: true
+  extinction_bands: {}
+  extinction_band_frequencies: {}
   param_keys:
   - f0
   - f0_rev
@@ -75,10 +79,14 @@ fit:
     p: 2.2
 
 === GOODNESS OF FIT ===
+Detection-only diagnostics at posterior-median parameters (including AIC/BIC):
 Data points used: 41
 Fitted parameters: 5
+Upper-limit fitting enabled: True
+Upper limits used: 3
+Upper-limit log-likelihood at posterior-median parameters: -37.175
 Degrees of freedom: 41 - 5 = 36
-Chi-square: 106.402
-Reduced chi-square: 2.95562
-AIC: 116.402
-BIC: 124.97
+Chi-square: 119.64
+Reduced chi-square: 3.32334
+AIC: 129.64
+BIC: 138.208

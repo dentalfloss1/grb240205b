@@ -27,34 +27,35 @@
     "fixed_params": {
       "nuc0_rev": 800000000.0,
       "nuc_0": 800000000.0,
-      "g": 2.5
+      "g": 2.5,
+      "p": 2.2
     },
     "parameters": {
       "f0": {
-        "value": 0.0013477024606753914,
-        "errneg": 0.0001306008663990504,
-        "errpos": 0.0001506441274134059,
+        "value": 0.0010843432894584268,
+        "errneg": 0.00045716165072737843,
+        "errpos": 0.00033817403746486227,
         "status": "fitted",
         "unit": "Jy"
       },
       "f0_rev": {
-        "value": 0.006089982616439852,
-        "errneg": 0.00036918843226402265,
-        "errpos": 0.0004618510659673194,
+        "value": 0.027420479446787542,
+        "errneg": 0.021038356864599966,
+        "errpos": 0.0050834336985839945,
         "status": "fitted",
         "unit": "Jy"
       },
       "nua0_rev": {
-        "value": 5.391865364125953,
-        "errneg": 3.6438856886880755,
-        "errpos": 4.518704300598082,
+        "value": 82.79881997385377,
+        "errneg": 72.4337082536849,
+        "errpos": 11.952097673830579,
         "status": "fitted",
         "unit": "GHz"
       },
       "num0_rev": {
-        "value": 825661.4124031782,
-        "errneg": 105662.75344040233,
-        "errpos": 96693.8077347884,
+        "value": 67145.25770619599,
+        "errneg": 16900.15620503782,
+        "errpos": 723877.1558150875,
         "status": "fitted",
         "unit": "GHz"
       },
@@ -66,16 +67,16 @@
         "unit": "GHz"
       },
       "nua_0": {
-        "value": 17.23875682696432,
-        "errneg": 2.4514309441512125,
-        "errpos": 3.105750068198354,
+        "value": 13.522327883803744,
+        "errneg": 6.984711186544132,
+        "errpos": 5.78592790911047,
         "status": "fitted",
         "unit": "GHz"
       },
       "num_0": {
-        "value": 135.75090482354966,
-        "errneg": 26.842986356300756,
-        "errpos": 31.747708659460557,
+        "value": 189.9323211208036,
+        "errneg": 73.2295393953315,
+        "errpos": 373.4889299930121,
         "status": "fitted",
         "unit": "GHz"
       },
@@ -92,12 +93,20 @@
         "errpos": null,
         "status": "fixed",
         "unit": null
+      },
+      "p": {
+        "value": 2.2,
+        "errneg": null,
+        "errpos": null,
+        "status": "fixed",
+        "unit": null
       }
     },
     "fixed_parameters": [
       "nuc0_rev",
       "nuc_0",
-      "g"
+      "g",
+      "p"
     ],
     "units": {
       "flux": "Jy",
@@ -109,10 +118,13 @@
     "ndata": 57,
     "nfit": 6,
     "DOF": 51,
-    "chisq": 251.6444965105912,
-    "redchisq": 4.934205813933161,
-    "AIC": 263.64449651059124,
-    "BIC": 275.9028041175985
+    "chisq": 283.68778195256834,
+    "redchisq": 5.562505528481732,
+    "AIC": 295.68778195256834,
+    "BIC": 307.9460895595756,
+    "fit_upper_limits": true,
+    "nupper": 3,
+    "upper_limit_log_likelihood": -28.329585056053105
   },
   "config": {
     "burst": {
@@ -135,7 +147,8 @@
       "fit_g": false,
       "apply_fs_absorption": false,
       "k": 0,
-      "p": 2.2
+      "p": 2.2,
+      "break_smoothing": 0.2
     },
     "fit": {
       "initial_guess": {
@@ -148,6 +161,7 @@
         "num_0": 20000.0,
         "nuc_0": 800000000.0,
         "t_j": null,
+        "p": 2.2,
         "g": 2.5
       },
       "bounds": {
@@ -187,6 +201,10 @@
           200.0,
           200.0
         ],
+        "p": [
+          2.2,
+          2.2
+        ],
         "g": [
           2.5,
           2.5
@@ -202,6 +220,9 @@
       "check_interval": 1000,
       "autocorr_ratio": 50,
       "autocorr_tol": 0.02,
+      "fit_upper_limits": true,
+      "extinction_bands": {},
+      "extinction_band_frequencies": {},
       "param_keys": [
         "f0",
         "f0_rev",
@@ -213,7 +234,8 @@
       "fixed_params": {
         "nuc0_rev": 800000000.0,
         "nuc_0": 800000000.0,
-        "g": 2.5
+        "g": 2.5,
+        "p": 2.2
       }
     }
   }

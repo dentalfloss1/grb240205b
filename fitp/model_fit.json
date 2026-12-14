@@ -11,7 +11,7 @@
   "model": {
     "type": "forward_reverse",
     "k": 2,
-    "p": 2.1848014341242314,
+    "p": 2.1884154060528855,
     "reverse_shell": "thick",
     "fit_g": false
   },
@@ -31,23 +31,23 @@
     },
     "parameters": {
       "f0": {
-        "value": 0.0029769618990448756,
-        "errneg": 8.017180830036151e-05,
-        "errpos": 8.297426401267889e-05,
+        "value": 0.00320235355108261,
+        "errneg": 6.65480672048524e-05,
+        "errpos": 6.516590406334746e-05,
         "status": "fitted",
         "unit": "Jy"
       },
       "f0_rev": {
-        "value": 0.01076503442944968,
-        "errneg": 0.0017395394231169998,
-        "errpos": 0.001795373302743394,
+        "value": 0.01006011690930688,
+        "errneg": 0.001487777316142207,
+        "errpos": 0.0016683383968096911,
         "status": "fitted",
         "unit": "Jy"
       },
       "nua0_rev": {
-        "value": 25.296645201282416,
-        "errneg": 2.4226957413380994,
-        "errpos": 3.171588227259754,
+        "value": 25.65931741566907,
+        "errneg": 2.542276327225192,
+        "errpos": 2.841501294535263,
         "status": "fitted",
         "unit": "GHz"
       },
@@ -66,16 +66,16 @@
         "unit": "GHz"
       },
       "nua_0": {
-        "value": 20.705622277600927,
-        "errneg": 2.207034067538043,
-        "errpos": 1.8216374762922811,
+        "value": 20.449429666808385,
+        "errneg": 1.3377393689854316,
+        "errpos": 1.2804619029149968,
         "status": "fitted",
         "unit": "GHz"
       },
       "num_0": {
-        "value": 1565.9054269171393,
-        "errneg": 100.23769178180487,
-        "errpos": 117.74240114356144,
+        "value": 1445.931545679367,
+        "errneg": 77.92297412551079,
+        "errpos": 81.09818850294982,
         "status": "fitted",
         "unit": "GHz"
       },
@@ -87,9 +87,9 @@
         "unit": "GHz"
       },
       "p": {
-        "value": 2.1848014341242314,
-        "errneg": 0.03984535793105293,
-        "errpos": 0.04254447999040201,
+        "value": 2.1884154060528855,
+        "errneg": 0.03637735270236098,
+        "errpos": 0.03610296818822434,
         "status": "fitted",
         "unit": null
       }
@@ -109,10 +109,13 @@
     "ndata": 57,
     "nfit": 6,
     "DOF": 51,
-    "chisq": 206.13730744438146,
-    "redchisq": 4.0419079891055185,
-    "AIC": 218.13730744438146,
-    "BIC": 230.39561505138877
+    "chisq": 215.80755539597703,
+    "redchisq": 4.231520694038766,
+    "AIC": 227.80755539597703,
+    "BIC": 240.06586300298434,
+    "fit_upper_limits": true,
+    "nupper": 3,
+    "upper_limit_log_likelihood": -13.280451445872117
   },
   "config": {
     "burst": {
@@ -135,7 +138,8 @@
       "fit_g": false,
       "apply_fs_absorption": false,
       "k": 2,
-      "p": 2.2
+      "p": 2.2,
+      "break_smoothing": 0.2
     },
     "fit": {
       "initial_guess": {
@@ -202,6 +206,9 @@
       "check_interval": 1000,
       "autocorr_ratio": 50,
       "autocorr_tol": 0.02,
+      "fit_upper_limits": true,
+      "extinction_bands": {},
+      "extinction_band_frequencies": {},
       "param_keys": [
         "f0",
         "f0_rev",

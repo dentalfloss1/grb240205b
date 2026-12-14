@@ -18,6 +18,7 @@ model:
   apply_fs_absorption: false
   k: 2
   p: 2.2
+  break_smoothing: 0.2
 fit:
   initial_guess:
     p: 2.2
@@ -71,6 +72,9 @@ fit:
   check_interval: 1000
   autocorr_ratio: 50
   autocorr_tol: 0.02
+  fit_upper_limits: true
+  extinction_bands: {}
+  extinction_band_frequencies: {}
   param_keys:
   - f0
   - f0_rev
@@ -84,10 +88,14 @@ fit:
     nuc_0: 800000000.0
 
 === GOODNESS OF FIT ===
+Detection-only diagnostics at posterior-median parameters (including AIC/BIC):
 Data points used: 57
 Fitted parameters: 6
+Upper-limit fitting enabled: True
+Upper limits used: 3
+Upper-limit log-likelihood at posterior-median parameters: -13.2805
 Degrees of freedom: 57 - 6 = 51
-Chi-square: 206.137
-Reduced chi-square: 4.04191
-AIC: 218.137
-BIC: 230.396
+Chi-square: 215.808
+Reduced chi-square: 4.23152
+AIC: 227.808
+BIC: 240.066

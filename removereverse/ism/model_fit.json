@@ -27,23 +27,23 @@
     },
     "parameters": {
       "f0": {
-        "value": 0.00074794501506375,
-        "errneg": 4.386457846606944e-05,
-        "errpos": 0.0005523814736439648,
+        "value": 0.0009274278780178921,
+        "errneg": 0.00013186619781082253,
+        "errpos": 0.0001965796151616665,
         "status": "fitted",
         "unit": "Jy"
       },
       "nua_0": {
-        "value": 7.14683561947561,
-        "errneg": 0.9012216187947413,
-        "errpos": 8.733845726852351,
+        "value": 8.610339443099592,
+        "errneg": 1.8726100828423782,
+        "errpos": 2.629805339853526,
         "status": "fitted",
         "unit": "GHz"
       },
       "num_0": {
-        "value": 449.74120506556756,
-        "errneg": 302.1592170906489,
-        "errpos": 62.88006360695192,
+        "value": 311.5776728594177,
+        "errneg": 100.59187645177116,
+        "errpos": 121.25786371391825,
         "status": "fitted",
         "unit": "GHz"
       },
@@ -76,10 +76,13 @@
     "ndata": 25,
     "nfit": 3,
     "DOF": 22,
-    "chisq": 88.2803537561731,
-    "redchisq": 4.012743352553323,
-    "AIC": 94.2803537561731,
-    "BIC": 97.9369812307777
+    "chisq": 105.91047407746112,
+    "redchisq": 4.814112458066415,
+    "AIC": 111.91047407746112,
+    "BIC": 115.56710155206572,
+    "fit_upper_limits": true,
+    "nupper": 2,
+    "upper_limit_log_likelihood": -33.77424890199897
   },
   "config": {
     "burst": {
@@ -100,6 +103,7 @@
       "type": "forward_only",
       "k": 0,
       "p": 2.2,
+      "break_smoothing": 0.2,
       "reverse_shell": "thick",
       "fit_g": false
     },
@@ -160,6 +164,9 @@
       },
       "max_rest_freq": 1000.0,
       "fit_xrt": false,
+      "fit_upper_limits": true,
+      "extinction_bands": {},
+      "extinction_band_frequencies": {},
       "param_keys": [
         "f0",
         "nua_0",
